@@ -13,7 +13,7 @@ often the only durable specification there is. READMEs link to files,
 files import files, docs cite commands, commands name outputs. Pull those
 links and you can audit things the prose never states.
 
-CC0. Python 3 standard library only. No network. Parses under 3.9.
+CC0. Python 3 standard library only. No network. Parses under 3.10.
 Phone-buildable.
 
 ```
