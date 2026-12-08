@@ -1,13 +1,17 @@
 {
   "schema": "vca-edge-ledger/1",
-  "base": "/home/ubuntu/work-wo10/repos/vibe-code-audit",
+  "base": "/tmp/claude-0/s/436905078779/scratchpad/fix/vibe-code-audit",
   "files": [
     ".github/workflows/checks.yml",
+    "AGENT_RULES.md",
+    "AUDIT_LINK.md",
     "CLAIM_TABLE.md",
     "READING_PROTOCOL.md",
     "README.md",
     "READ_ME_THIS_WAY.md",
+    "SECURITY.md",
     "WORK_ORDER.md",
+    "audit/PROJECT_STATUS.json",
     "crosslink_scan.py",
     "memory-archive/README.md",
     "situation_help.py",
@@ -17,6 +21,66 @@
     "tool_use_audit.py"
   ],
   "edges": [
+    {
+      "source": "AGENT_RULES.md",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/AGENT_ROUTINE.md**.",
+      "kind": "url",
+      "line": 4,
+      "resolvable": false
+    },
+    {
+      "source": "AGENT_RULES.md",
+      "target": "CLAUDE.md",
+      "kind": "path_ref",
+      "line": 19,
+      "resolvable": false
+    },
+    {
+      "source": "AGENT_RULES.md",
+      "target": "AGENTS.md",
+      "kind": "path_ref",
+      "line": 19,
+      "resolvable": false
+    },
+    {
+      "source": "AUDIT_LINK.md",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md",
+      "kind": "url",
+      "line": 3,
+      "resolvable": false,
+      "note": "v0.1 \u2014 PROPOSED"
+    },
+    {
+      "source": "AUDIT_LINK.md",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md",
+      "kind": "url",
+      "line": 5,
+      "resolvable": false,
+      "note": "Oldest-first progress list"
+    },
+    {
+      "source": "AUDIT_LINK.md",
+      "target": "audit/PROJECT_STATUS.json",
+      "kind": "md_link",
+      "line": 5,
+      "resolvable": true,
+      "note": "Repository-local current state"
+    },
+    {
+      "source": "AUDIT_LINK.md",
+      "target": "audit/PROJECT_STATUS.json",
+      "kind": "path_ref",
+      "line": 5,
+      "resolvable": true
+    },
+    {
+      "source": "AUDIT_LINK.md",
+      "target": "https://github.com/JinnZ2/vibe-code-audit/commit/d3c7f18bc709d5bda4c22a3e3e383b489686ebf3",
+      "kind": "url",
+      "line": 7,
+      "resolvable": false,
+      "note": "`d3c7f18bc709d5bda4c22a3e3e383b489686ebf"
+    },
     {
       "source": "CLAIM_TABLE.md",
       "target": "python3 test_audit.py",
@@ -368,6 +432,92 @@
       "kind": "path_ref",
       "line": 92,
       "resolvable": true
+    },
+    {
+      "source": "README.md",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md",
+      "kind": "url",
+      "line": 106,
+      "resolvable": false,
+      "note": "oldest-first progress list"
+    },
+    {
+      "source": "README.md",
+      "target": "audit/PROJECT_STATUS.json",
+      "kind": "md_link",
+      "line": 106,
+      "resolvable": true,
+      "note": "this repository\u2019s current state"
+    },
+    {
+      "source": "README.md",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md",
+      "kind": "url",
+      "line": 106,
+      "resolvable": false
+    },
+    {
+      "source": "README.md",
+      "target": "audit/PROJECT_STATUS.json",
+      "kind": "path_ref",
+      "line": 106,
+      "resolvable": true
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/SECURITY.md**",
+      "kind": "url",
+      "line": 6,
+      "resolvable": false
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "SECURITY.md",
+      "kind": "path_ref",
+      "line": 10,
+      "resolvable": true
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "git clone --depth 1 https://github.com/JinnZ2/<repo>.git",
+      "kind": "command",
+      "line": 15,
+      "resolvable": false
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "https://github.com/JinnZ2/<repo",
+      "kind": "url",
+      "line": 15,
+      "resolvable": false
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "git status",
+      "kind": "command",
+      "line": 19,
+      "resolvable": false
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "python3 -I",
+      "kind": "command",
+      "line": 28,
+      "resolvable": false
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "python3 -I",
+      "kind": "command",
+      "line": 45,
+      "resolvable": false
+    },
+    {
+      "source": "SECURITY.md",
+      "target": "requirements.txt",
+      "kind": "path_ref",
+      "line": 59,
+      "resolvable": false
     },
     {
       "source": "WORK_ORDER.md",
@@ -1106,18 +1256,88 @@
       "kind": "path_ref",
       "line": 54,
       "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "https://github.com/JinnZ2/vibe-code-audit",
+      "kind": "url",
+      "line": 3,
+      "resolvable": false
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "README.md",
+      "kind": "path_ref",
+      "line": 26,
+      "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "ledgers/self_audit.json",
+      "kind": "path_ref",
+      "line": 29,
+      "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "samples/self_audit.sample.txt",
+      "kind": "path_ref",
+      "line": 30,
+      "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "test_audit.py",
+      "kind": "path_ref",
+      "line": 31,
+      "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "tool_use_audit.py",
+      "kind": "path_ref",
+      "line": 32,
+      "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "test_audit.py",
+      "kind": "path_ref",
+      "line": 35,
+      "resolvable": true
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "https://github.com/JinnZ2/vibe-code-audit/actions/runs/46423281927",
+      "kind": "url",
+      "line": 42,
+      "resolvable": false
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md",
+      "kind": "url",
+      "line": 49,
+      "resolvable": false
+    },
+    {
+      "source": "audit/PROJECT_STATUS.json",
+      "target": "https://github.com/JinnZ2/vibe-code-audit/blob/main/audit/PROJECT_STATUS.json",
+      "kind": "url",
+      "line": 59,
+      "resolvable": false
     }
   ],
   "counts": {
-    "files": 13,
-    "edges": 155,
+    "files": 17,
+    "edges": 185,
     "by_kind": {
       "cites_claim": 27,
-      "command": 3,
+      "command": 7,
       "import": 24,
-      "md_link": 5,
-      "path_ref": 95,
-      "url": 1
+      "md_link": 7,
+      "path_ref": 107,
+      "url": 13
     }
   }
 }
