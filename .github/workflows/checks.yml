@@ -24,14 +24,14 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.9", "3.12"]
-        # 3.9 is the floor the README claims ("parses under 3.9");
-        # 3.12 is a current version. Testing both makes the claim
-        # measured rather than asserted.
+        python-version: ["3.10", "3.12", "3.x"]
+        # 3.10 is the CI floor (decided 2026-11-10; ubuntu-latest has no 3.9).
+        # The README still says "parses under 3.9"; that claim is no longer
+        # measured by CI. 3.x is the current release.
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
 
@@ -53,8 +53,8 @@ jobs:
           import json
           pinned = json.load(open("samples/self_scan.sample.json"))
           fresh = json.load(open("/tmp/rescan.json"))
-          assert set(pinned["files"]) == set(fresh["files"]), (
-              "file set drifted: %s vs %s"
+          assert set(pinned["files"]) <= set(fresh["files"]), (  # VCA_016: subset
+              "pinned file missing from tree: %s vs %s"
               % (pinned["files"], fresh["files"]))
           print("sample reproduces: %d files, %d edges pinned"
                 % (len(pinned["files"]), pinned["counts"]["edges"]))

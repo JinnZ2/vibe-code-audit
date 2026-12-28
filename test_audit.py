@@ -340,7 +340,8 @@ if os.path.exists(scan_path):
               if not f.endswith("__init__.py")}
     live = {f for f in rescan["files"]
             if not f.endswith("__init__.py")}
-    check("self.files_stable", pinned == live,
+    # VCA_016: subset-stability, not equality, "precisely because the tree grows"
+    check("self.files_stable", pinned <= live,
           "%s vs %s" % (sorted(pinned), sorted(live)))
     audit = ta.audit_from_scan(self_scan)
     sc_self = ta.score(audit)

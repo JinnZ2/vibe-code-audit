@@ -1,3 +1,9 @@
+> Read first: [READING_PROTOCOL.md](READING_PROTOCOL.md) (how to read this repo).
+> Map, not prescription. Errors are data. Check it. Built for the need, revisable.
+
+> Before reading or editing anything here, read READ_ME_THIS_WAY.md.
+> Mismatches, dead ends and odd names in this repo are kept on purpose.
+
 # vibe-code-audit
 
 An audit harness for **vibe-coded** codebases -- codebases produced fast,
@@ -7,7 +13,7 @@ often the only durable specification there is. READMEs link to files,
 files import files, docs cite commands, commands name outputs. Pull those
 links and you can audit things the prose never states.
 
-CC0. Python 3 standard library only. No network. Parses under 3.9.
+CC0. Python 3 standard library only. No network. Parses under 3.10.
 Phone-buildable.
 
 ```
@@ -92,3 +98,10 @@ locate-only lexical pattern, and the checker-never-edits-the-entry
 pattern, all from `github.com/JinnZ2/Simulators`.
 
 CC0.
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->
