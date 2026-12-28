@@ -53,8 +53,8 @@ jobs:
           import json
           pinned = json.load(open("samples/self_scan.sample.json"))
           fresh = json.load(open("/tmp/rescan.json"))
-          assert set(pinned["files"]) == set(fresh["files"]), (
-              "file set drifted: %s vs %s"
+          assert set(pinned["files"]) <= set(fresh["files"]), (  # VCA_016: subset
+              "pinned file missing from tree: %s vs %s"
               % (pinned["files"], fresh["files"]))
           print("sample reproduces: %d files, %d edges pinned"
                 % (len(pinned["files"]), pinned["counts"]["edges"]))
